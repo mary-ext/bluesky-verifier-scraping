@@ -1,7 +1,7 @@
 {
 	"profile": {
-		"handle": "esaconnectivity.esa.int",
-		"name": "ESA Connectivity and Secure Communications"
+		"handle": "resilience.esa.int",
+		"name": "ESA Resilience, Navigation and Connectivity"
 	},
 	"verifiedBy": {
 		"did:plc:z72i7hdynmk6r22z27h6tvur": {
