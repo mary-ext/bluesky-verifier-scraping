@@ -1,0 +1,11 @@
+{
+	"profile": {
+		"handle": "pangram.com",
+		"name": "Pangram Labs"
+	},
+	"verifiedBy": {
+		"did:plc:z72i7hdynmk6r22z27h6tvur": {
+			"at": 1796320763007
+		}
+	}
+}
