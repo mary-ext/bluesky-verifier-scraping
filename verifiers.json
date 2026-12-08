@@ -250,16 +250,6 @@
 				"bluesky": "valid"
 			}
 		},
-		"did:plc:xwqgusybtrpm67tcwqdfmzvy": {
-			"at": 1749582606032,
-			"profile": {
-				"handle": "ign.com",
-				"name": "IGN"
-			},
-			"sources": {
-				"bluesky": "valid"
-			}
-		},
 		"did:plc:y3xrmnwvkvsq4tqcsgwch4na": {
 			"at": 1748439013891,
 			"profile": {
