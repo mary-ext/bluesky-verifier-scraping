@@ -1,6 +1,6 @@
 # Bluesky verified accounts
 
-Last updated: 2026-12-08T09:47:44.417Z[^1]
+Last updated: 2026-12-10T12:57:34.304Z[^1]
 
 ## Bluesky
 
@@ -18,6 +18,7 @@ Last updated: 2026-12-08T09:47:44.417Z[^1]
 | ✅ <a href="https://bsky.app/profile/did:plc:2w45zyhuklwihpdc7oj3mi63"><b>Forbes</b> (@forbes.com)</a> |
 | ✅ <a href="https://bsky.app/profile/did:plc:nl32untxngcg74dl3w7scd74"><b>Guardian US</b> (@us.theguardian.com)</a> |
 | ✅ <a href="https://bsky.app/profile/did:plc:j4eroku3volozvv6ljsnnfec"><b>HuffPost</b> (@huffpost.com)</a> |
+| ✅ <a href="https://bsky.app/profile/did:plc:xwqgusybtrpm67tcwqdfmzvy"><b>IGN</b> (@ign.com)</a> |
 | ✅ <a href="https://bsky.app/profile/did:plc:d2jith367s6ybc3ldsusgdae"><b>Los Angeles Times</b> (@latimes.com)</a> |
 | ✅ <a href="https://bsky.app/profile/did:plc:fivojrvylkim4nuo3pfqcf3k"><b>Microsoft</b> (@microsoft.com)</a> |
 | ✅ <a href="https://bsky.app/profile/did:plc:ofbkqcjzvm6gtwuufsubnkaf"><b>MS NOW</b> (@ms.now)</a> |
