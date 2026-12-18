@@ -1,0 +1,11 @@
+{
+	"profile": {
+		"handle": "edps.europa.eu",
+		"name": "European Data Protection Supervisor"
+	},
+	"verifiedBy": {
+		"did:plc:z72i7hdynmk6r22z27h6tvur": {
+			"at": 1797524119324
+		}
+	}
+}
